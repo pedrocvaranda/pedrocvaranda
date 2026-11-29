@@ -1,62 +1,16 @@
 # Hey there! 👋 I'm Pedro Varanda
 
-Research-driven builder, competitive mathematician and aspiring computer scientist <br>
-Exploring the intersection of finance, math, computer science and real-world applications <br>
-I've had a 2-year experience working/studying with [**Codaqui**](https://codaqui.dev)
+Incoming Applied Mathematics student at **FGV EMAp** (full scholarship) <br>
+Quantitative finance, with machine learning and Monte Carlo simulation as tools <br>
+Olympiad medalist in astronomy, mathematics and geography <br>
+2 years of work/study with [**Codaqui**](https://codaqui.dev)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--5199--1745-green?style=flat&logo=orcid)](https://orcid.org/0009-0004-5199-1745)
 
-## Languages
-* **Portuguese** | Native 🇧🇷
-* **English** | Fluent / Bilingual 🇬🇧
-* **Spanish** | Fluent 🇪🇸
-* **German / French / Italian** | Targeting proficiency by 2030 🇩🇪 🇫🇷 🇮🇹
+## Education
 
-## Research
-
-### **Varandian Optics: A Non-Euclidean Formulation of Light Propagation**
-
-Extended geometric optics to constant-curvature spaces using Riemannian geometry, 
-establishing new optical laws for propagation, refraction, and reflection in 
-curved manifolds.
-
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529071-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.18529071)
-
-### [Interactive simulator](https://github.com/pedrocvaranda/varadian-optics-simulator)
-Interactive 2D visualization of light propagation in constant-curvature spaces
-
-**Tech:** Python • NumPy • Jupyter Notebooks
-
-## Achievements
-
-### Astronomy & Astrophysics
-- 🥇 **OBA 2025**: Gold Medal + **#1 in Brazil** (Perfect Score)
-- 🏅 **OBA 2023**: Gold Medal + #2 in Brazil
-- 🏅 **OBA 2024**: Gold Medal + #3 in Brazil
-- 🎯 **IOAA**: 4× Selected for Brazilian National Team Selection
-- 🪐 **IAAC**: Invitation
-
-### Mathematics
-- 🥇 **Canguru**: 4× Consecutive Gold Medals (2022-2025) + Silver Medal (2026)
-- 🥉 **IYMC 2025**: Bronze Medal, Top 10% Global 
-- 🥉 **OBMEP**: 2× Bronze Medals (2023, 2025)
-- 🧮 **GLRC**: Invitation
-
-### Physics & Geography
-- ⚡ **IPhyc**: International Physics Competition (Pre Finalist)
-- 🥇 **OBG**: 3x Consecutive Gold Medals (2024-2026)
-- 🐈 **GQMC**: Invitation
-
-### Leadership & Scientific Outreach
-
-- 🌐 **IYMC Ambassador Program**: 4× Invited for the International Ambassadors Selection
-- ⚛️ **IPhyc Ambassador Program**: Invited for the Physics Outreach & Ambassador Track
-
-
-### Research
-- 📄 **Varandian Optics**
-- 🎓 **Stanford Online**: 3× Certificates in ML
-- 🌐 **AWS**: Certificates in LLMs
+- 🎓 **FGV EMAp**: B.Sc. in Applied Mathematics, starting 2027. Admitted **2nd place**, full scholarship
+- 🏫 **High school (grades 9–12)**: Valedictorian in 9th and 12th grade. Top of my class throughout school; top 3 in the whole school in 16 of 16 terms, #1 in 12 of them
 
 ## Featured Projects
 
@@ -67,24 +21,6 @@ risk-adjusted capital allocation. Helps small operators survive uncertainty.
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529639-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.18529639)
 
 **Tech:** Python • scikit-learn • NumPy • Pandas • Streamlit
-
----
-
-### [Golang Roadmap](https://github.com/pedrocvaranda/golang-roadmap)
-A structured, progressive Go (Golang) study roadmap designed for 2026, covering fundamentals to advanced topics.
-
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529639-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.20099794) 
-
-**Tech:** Golang • HTML • MySQL
-
----
-
-### [Intelligent Chess Trainer](https://github.com/pedrocvaranda/treinador-xadrez)
-Interactive chess learning system with strategic insights for the Queen's Gambit opening.
-
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529071-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.19040991)
-
-**Tech:** Python • python-chess
 
 ---
 
@@ -103,6 +39,67 @@ Portable agent skill for improving long-context behavior in AI assistants
 **Tech:** Markdown
 
 ---
+
+### [Golang Roadmap](https://github.com/pedrocvaranda/golang-roadmap)
+A structured, progressive Go (Golang) study roadmap designed for 2026, covering fundamentals to advanced topics.
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20099794-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.20099794) 
+
+**Tech:** Golang • HTML • MySQL
+
+---
+
+### [Intelligent Chess Trainer](https://github.com/pedrocvaranda/treinador-xadrez)
+Interactive chess learning system with strategic insights for the Queen's Gambit opening.
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19040991-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.19040991)
+
+**Tech:** Python • python-chess
+
+---
+
+## Research
+
+### **Varandian Optics: A Non-Euclidean Formulation of Light Propagation**
+
+Extended geometric optics to constant-curvature spaces using Riemannian geometry, 
+establishing new optical laws for propagation, refraction, and reflection in 
+curved manifolds.
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529071-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.18529071)
+
+### [Interactive simulator](https://github.com/pedrocvaranda/varandian-optics-simulator)
+Interactive 2D visualization of light propagation in constant-curvature spaces
+
+**Tech:** Python • NumPy • Jupyter Notebooks
+
+## Training & Certifications
+
+- 🎓 **Stanford Online**: 3× Certificates in ML
+- 🌐 **AWS**: Certificates in LLMs
+
+## Achievements
+
+### Astronomy & Astrophysics
+- 🥇 **OBA 2025**: Gold Medal + **#1 in Brazil** (Perfect Score)
+- 🏅 **OBA 2023**: Gold Medal + #2 in Brazil
+- 🏅 **OBA 2024**: Gold Medal + #3 in Brazil
+- 🎯 **IOAA**: 4× Selected for Brazilian National Team Selection
+
+### Mathematics
+- 🥇 **Canguru**: 4× Consecutive Gold Medals (2022-2025) + Silver Medal (2026)
+- 🥉 **IYMC 2025**: Bronze Medal, Top 10% Global 
+- 🥉 **OBMEP**: 2× Bronze Medals (2023, 2025)
+
+### Physics & Geography
+- ⚡ **IPhyc**: International Physics Competition (Pre Finalist)
+- 🥇 **OBG**: 3x Consecutive Gold Medals (2024-2026)
+
+## Languages
+* **Portuguese** | Native 🇧🇷
+* **English** | Fluent / Bilingual 🇬🇧
+* **Spanish** | Fluent 🇪🇸
+* **German / French / Italian** | Targeting proficiency by 2030 🇩🇪 🇫🇷 🇮🇹
 
 ## Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
