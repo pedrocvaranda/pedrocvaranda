@@ -3,6 +3,7 @@
 Incoming Applied Mathematics student at **FGV EMAp** (full scholarship) <br>
 Quantitative finance, with machine learning and Monte Carlo simulation as tools <br>
 Olympiad medalist in astronomy, mathematics and geography <br>
+Author of **Varandian Optics: A Non-Euclidean Formulation of Light Propagation** <br>
 2 years of work/study with [**Codaqui**](https://codaqui.dev)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--5199--1745-green?style=flat&logo=orcid)](https://orcid.org/0009-0004-5199-1745)
