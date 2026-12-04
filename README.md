@@ -33,13 +33,6 @@ Monte Carlo simulation engine for market data collection, price validation, para
 
 ---
 
-### [Cognitree Agent Skill](https://github.com/pedrocvaranda/cognitree-agent-skill)
-Portable agent skill for improving long-context behavior in AI assistants
-
-**Tech:** Markdown
-
----
-
 ### [Golang Roadmap](https://github.com/pedrocvaranda/golang-roadmap)
 A structured, progressive Go (Golang) study roadmap designed for 2026, covering fundamentals to advanced topics.
 
@@ -55,6 +48,13 @@ High-performance prompt generator to maximize learning in NotebookLM
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24836444-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.24836444) 
 
 **Tech:** HTML
+
+---
+
+### [Cognitree Agent Skill](https://github.com/pedrocvaranda/cognitree-agent-skill)
+Portable agent skill for improving long-context behavior in AI assistants
+
+**Tech:** Markdown
 
 ---
 
