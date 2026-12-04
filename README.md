@@ -15,9 +15,8 @@ Author of **Varandian Optics: A Non-Euclidean Formulation of Light Propagation**
 
 ## Featured Projects
 
-### [Smart Cash Allocation Model](https://github.com/pedrocvaranda/modelo_alocacao_caixa)
-Machine learning-based financial optimizer using Monte Carlo simulation for 
-risk-adjusted capital allocation. Helps small operators survive uncertainty.
+### [Smart Cash Allocation Model](https://github.com/pedrocvaranda/cash-allocation-model)
+Machine learning-based financial optimizer using Monte Carlo simulation for risk-adjusted capital allocation. Helps small operators survive uncertainty.
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529639-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.18529639)
 
@@ -50,12 +49,12 @@ A structured, progressive Go (Golang) study roadmap designed for 2026, covering 
 
 ---
 
-### [Intelligent Chess Trainer](https://github.com/pedrocvaranda/treinador-xadrez)
-Interactive chess learning system with strategic insights for the Queen's Gambit opening.
+### [NotebookLM Power Prompt](https://github.com/pedrocvaranda/notebooklm-power-prompt)
+High-performance prompt generator to maximize learning in NotebookLM
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19040991-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.19040991)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24836444-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.24836444) 
 
-**Tech:** Python • python-chess
+**Tech:** HTML
 
 ---
 
