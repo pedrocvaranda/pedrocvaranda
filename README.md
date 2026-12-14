@@ -80,8 +80,8 @@ Interactive 2D visualization of light propagation in constant-curvature spaces
 ## Achievements
 
 ### Mathematics
-- 🥈 **IYMC 2026**: Silver Medal + **#2 in Brazil** (Top 2% Global)
-- 🥉 **IYMC 2025**: Bronze Medal, Top 10% Global
+- 🥈 **IYMC 2026**: Silver Medal + **#2 National Award in Brazil** (Top 2% Global)
+- 🥉 **IYMC 2025**: Bronze Medal (Top 10% Global)
 - 🥇 **Canguru**: 4× Consecutive Gold Medals (2022-2025) + Silver Medal (2026)
 - 🥉 **OBMEP**: 2× Bronze Medals (2023, 2025)
 
