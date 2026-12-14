@@ -79,17 +79,17 @@ Interactive 2D visualization of light propagation in constant-curvature spaces
 
 ## Achievements
 
-### Astronomy & Astrophysics
-- 🥇 **OBA 2025**: Gold Medal + **#1 in Brazil** (Perfect Score)
-- 🏅 **OBA 2023**: Gold Medal + #2 in Brazil
-- 🏅 **OBA 2024**: Gold Medal + #3 in Brazil
-- 🎯 **IOAA**: 4× Selected for Brazilian National Team Selection
-
 ### Mathematics
 - 🥈 **IYMC 2026**: Silver Medal + **#2 in Brazil** (Top 2% Global)
 - 🥉 **IYMC 2025**: Bronze Medal, Top 10% Global
 - 🥇 **Canguru**: 4× Consecutive Gold Medals (2022-2025) + Silver Medal (2026)
 - 🥉 **OBMEP**: 2× Bronze Medals (2023, 2025)
+
+### Astronomy & Astrophysics
+- 🥇 **OBA 2025**: Gold Medal + **#1 in Brazil** (Perfect Score)
+- 🏅 **OBA 2023**: Gold Medal + #2 in Brazil
+- 🏅 **OBA 2024**: Gold Medal + #3 in Brazil
+- 🎯 **IOAA**: 4× Selected for Brazilian National Team Selection
 
 ### Physics & Geography
 - ⚡ **IPhyc**: International Physics Competition (Pre Finalist)
